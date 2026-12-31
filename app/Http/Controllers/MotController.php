@@ -16,7 +16,7 @@ class MotController extends Controller
                 ->where('mot_francais', 'like', "%$v%")
                 ->orWhere('traduction', 'like', "%$v%")))
             ->orderBy('mot_francais')
-            ->paginate(15) // 15 mots par page
+            ->paginate(15)  // 15 mots par page
             ->withQueryString(); // garde les filtres en changeant de page
         return view('mots.index', ['mots' => $mots] + $this->listes());
     }
