@@ -1,5 +1,5 @@
 <?php
-
+use Illuminate\Pagination\Paginator;
 namespace App\Providers;
 
 use Illuminate\Support\ServiceProvider;
@@ -20,5 +20,6 @@ class AppServiceProvider extends ServiceProvider
     public function boot(): void
     {
         //
+        Paginator::useBootstrapFive(); // pagination au style Bootstrap
     }
 }
